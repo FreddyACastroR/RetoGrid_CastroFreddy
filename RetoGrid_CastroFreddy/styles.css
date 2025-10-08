@@ -1,0 +1,82 @@
+:root{
+    --background: #a2b397;
+    --top: #25470d;
+    --bottom: #122c01;
+    --navi: #566d01;
+    --asi: #aecc03;
+    --cont: #280130;
+    --sect: #690404;
+    --tittle: #ffffff;
+}
+
+body {
+    background-color: var(--background);
+}
+
+.grid {
+    display: grid;
+    height: 80%;
+    margin: 4cm;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 6em 6em 6em 6em 6em 6em 6em;
+    column-gap: 1em;    
+    row-gap: 1em;
+}
+
+.top{
+    grid-column: 1/4;
+    grid-row: 1/1;
+    color: var(--tittle);
+    text-align:center;
+}
+
+
+.navi{
+    grid-column: 1/4;
+    grid-row: 2/2;
+}
+
+.asi{
+    grid-column: 1/1;
+    grid-row: 3/7;
+}
+
+.cont{
+    grid-column: 2 / 4;
+    grid-row: 3 / 5;
+}
+
+.sect{
+    grid-column: 2 / 4;
+    grid-row: 5 / 7;
+}
+
+.bottom{
+    grid-column: 1/4;
+    grid-row: 7/7;
+}
+
+.top{
+    background-color: var(--top);
+}
+
+.bottom{
+    background-color: var(--bottom);
+}
+
+.navi{
+    background-color: var(--navi);
+}
+
+.asi{
+    background-color: var(--asi);
+}
+
+.cont{
+    background-color: var(--cont);
+}
+
+.sect{
+    background-color: var(--sect);
+}
+
