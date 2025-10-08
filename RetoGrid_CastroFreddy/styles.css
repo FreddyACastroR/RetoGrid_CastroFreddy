@@ -20,7 +20,7 @@ body {
     grid-template-columns: 1fr 1fr 1fr;
     grid-template-rows: 6em 6em 6em 6em 6em 6em 6em;
     column-gap: 1em;    
-    row-gap: 1em;
+    row-gap: 1em; 
 }
 
 .top{
@@ -28,32 +28,54 @@ body {
     grid-row: 1/1;
     color: var(--tittle);
     text-align:center;
+    align-content: center;
+    font-size: 2.7rem;
 }
 
 
 .navi{
     grid-column: 1/4;
     grid-row: 2/2;
+    color: var(--tittle);
+    text-align:center;
+    align-content: center;
+    font-size: 2.7rem;
 }
 
 .asi{
     grid-column: 1/1;
     grid-row: 3/7;
+    color: var(--tittle);
+    text-align:center;
+    align-content: center;
+    font-size: 2.7rem;
 }
 
 .cont{
     grid-column: 2 / 4;
     grid-row: 3 / 5;
+    color: var(--tittle);
+    text-align:center;
+    align-content: center;
+    font-size: 2.7rem;
 }
 
 .sect{
     grid-column: 2 / 4;
     grid-row: 5 / 7;
+    color: var(--tittle);
+    text-align:center;
+    align-content: center;
+    font-size: 2.7rem;
 }
 
 .bottom{
     grid-column: 1/4;
     grid-row: 7/7;
+    color: var(--tittle);
+    text-align:center;
+    align-content: center;
+    font-size: 2.7rem;
 }
 
 .top{
